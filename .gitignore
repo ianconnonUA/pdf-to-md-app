@@ -1,0 +1,25 @@
+# Entornos Virtuales
+.venv/
+venv/
+env/
+__pycache__/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Directorios de conversiones locales y estáticos
+backend/conversions/
+backend/temp/
+backend/static/
+test.zip
+
+# Build local
+build/
+dist/
+*.spec
+
+# Archivos de SO
+.DS_Store
+Thumbs.db
